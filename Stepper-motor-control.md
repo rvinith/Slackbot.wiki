@@ -1,3 +1,7 @@
+correct stepper
+https://www.openimpulse.com/blog/products-page/product-category/42byghm809-stepper-motor-1-68-4-2-kg%E2%8B%85cm/
+
+
 l298n_dual_motor_controller_module.pdf
 http://www.tigoe.com/pcomp/code/circuits/motors/stepper-motors/
 https://www.arduino.cc/en/Reference/StepperConstructor
