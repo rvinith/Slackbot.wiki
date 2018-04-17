@@ -14,9 +14,32 @@ T=F*R, T=m*a*r; m is mass, a is acceleration, r is the radius of the wheel
 for 20 lbs that's
 =9.07*.2*.01=.01814 NM
 
+NEW# 
+so T/(a*r)*2.2lbs/kg= weight
+0.4118793/(.4*.0508)=44 lbs
+
+Step accuracy: ±5%
+Ambient temperature range: 20°C ~ 50°C
+Insulation resistance: 100MΩ Min.50V DC
+Dielectric strength: 500V AC for 1 minute
+Step angle: 0.9°
+400 steps / rev
+Voltage rating: 2.7 V
+Current rating: 1.68 A
+Resistance: 1.6 Ω per coil
+Inductance: 3.5 mH per coil
+Temperature rise tolerance: 80°C
+Holding torque: 4200 g⋅cm =0.4118793 NM
+Detent torque: 260 g⋅cm
+Number of leads: 4
+Motor length : 4.8 cm
+Nema 17 form factor
+Weight:  340 g
+
+OLDDDDDDD!# 
 so T/(a*r)*2.2lbs/kg=m
 .016/(.2*.01)*2.2
-# ### max is 17.6 lbs
+max is 17.6 lbs
 
 our specs:
 Step Angle (degrees) :1.8
