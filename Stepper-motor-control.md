@@ -13,9 +13,17 @@ https://www.robotshop.com/blog/en/drive-motor-sizing-tool-9698
 T=F*R, T=m*a*r; m is mass, a is acceleration, r is the radius of the wheel
 for 20 lbs that's
 =9.07*.2*.01=.01814 NM
+try T= I*alpha
+use I = 1/2MR^2 and a=alhpa*r alpha=a/r
+tau=1/2MRa
+2tau/(R*a)=M
 
 NEW# 
-so T/(a*r)*2.2lbs/kg= weight
+new idea:
+2tau/(R*a)*2.2lbs/kg=weight
+2*.412/(.05*.6)*2.2= 60 lbs
+
+old idea T/(a*r)*2.2lbs/kg= weight
 0.4118793/(.4*.0508)=44 lbs
 
 Step accuracy: ±5%
